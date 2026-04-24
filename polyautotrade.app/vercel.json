@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "app/api/trade/execute/route.ts": {
+      "regions": ["hnd1"],
+      "maxDuration": 60
+    },
+    "app/api/portfolio/route.ts": {
+      "regions": ["hnd1"]
+    },
+    "
